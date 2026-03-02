@@ -1,0 +1,443 @@
+<!--
+
+ _______   _  __
+|__   __| | |/ /
+   | |    |   / 
+   | |    |  <  
+   | |    |   \ 
+   |_|    |_|\_\
+   
+Copyright © taku
+taku.code
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./src/styles.css">
+  <title>Connie Land Portfolio Website</title>
+</head>
+<body>
+  <!-- move everything (header, main, footer, etc.) inside #smooth-content -->
+  <!-- Header -->
+  <header id="header" class="header">
+    <!-- Logo -->
+    <div class="logo-wrapper">
+      <a href="#">CNN</a>
+      <!-- Change src of img if you have logo -->
+      <!-- <img src="./src/assets/images/logo.png" alt="Logo"> -->
+    </div>
+    <!-- Navbar -->
+    <nav class="navbar menu closed" id="menu">
+      <ul class="navlink-container menu-links">
+        <li class="navlink link">
+          <a href="#home">Home</a>
+        </li>
+        <li class="navlink link">
+          <a href="#aboutMe"> About me</a>
+        </li>
+        <li class="navlink link">
+          <a href="#projectGallery">My Projects</a>
+        </li>
+        <li class="navlink link">
+          <a href="#servicesAndProcesses">Servicers & Processes</a>
+        </li>
+        <li class="navlink link">
+          <a href="#social">Discover</a>
+        </li>
+      </ul>
+    </nav>
+    <!-- CTA Contact me -->
+    <div class="cta-wrapper">
+      <button id="connect" class="cta cta--contact-me">Contact Me</button>
+    </div>
+
+    <!-- Hamburger Button -->
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>    
+  </header>
+  <!-- /Header -->
+
+  <!-- Fullscreen overlay menu -->
+  <div class="fullscreen-menu" id="fullscreenMenu">
+    <div class="fullscreen-menu__content">
+      <ul class="fullscreen-menu__links">
+        <li class="fullscreen-menu__link"><a href="#home">Home</a></li>
+        <li class="fullscreen-menu__link"><a href="#aboutMe">About Me</a></li>
+        <li class="fullscreen-menu__link"><a href="#projectGallery">My Projects</a></li>
+        <li class="fullscreen-menu__link"><a href="#servicesAndProcesses">Services & Processes</a></li>
+        <li class="fullscreen-menu__link"><a href="#social">Discover</a></li>
+      </ul>
+    </div>
+  </div>
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <!-- Overlay -->
+      <div id="overlay" class="overlay"></div>
+
+      <!-- Main Page -->
+      <main>
+        <!-- Hero Section -->
+        <section id="home" class="section hero">
+          <div class="container hero__content-container">
+            <div class="hero__image-wrapper">
+              <img src="./src/assets/images/hero/circular_connie_lang.svg" alt="Designer Connie Lang Circle text" class="hero__circuler-text">
+            </div>
+            <div class="hero__image-wrapper">
+              <img src="./src/assets/images/hero/hero.png" alt="Connie Lang" class="hero__connie">
+            </div>
+            
+            <!-- CTA Start a Project -->
+            <div class="cta-wrapper-2">
+              <button id="connect" class="cta cta--start-a-project">Start A Project</button>
+            </div>
+          </div>
+        </section>
+        <!-- /Hero Section -->
+
+        <!-- Horizontal text scrolling -->
+        <div class="horizontal-text-container">
+          <p class="horizontal-text">
+            <span>Design your vision -&nbsp;</span>
+            <span>Growing your business -&nbsp;</span>
+            <span>Branding effectively- &nbsp;</span>
+          </p>
+        </div>
+        <!-- /Horizontal text scrolling -->  
+
+        <!-- Recent Project Section -->
+        <section id="recentProjects" class="section recent-projects">
+          <!-- Recent projects year -->
+          <div class="container recent-projects__container">
+            <header class="year-wrapper ">
+              <h2 class="year"><span words-slide-up text-split>‘25</span></h2>
+            </header>
+            <!-- Recent projects content -->
+            <div class="recent-projects__content">
+              <article class="recent-projects__item">
+                <div class="recent-projects__image-wrapper">
+                  <img src="./src/assets/images/recent-projects/image-1.png" alt="Recent projects image 1" class="recent-projects__image">
+                </div>
+                <p class="recent-projects__description" words-slide-up text-split>We design visual identities that evoke trust and recognition.</p>
+              </article>
+              <article class="recent-projects__item">
+                <div class="recent-projects__image-wrapper">
+                  <img src="./src/assets/images/recent-projects/image-2.png" alt="Recent projects image 2" class="recent-projects__image">
+                </div>
+                <p class="recent-projects__description" words-slide-up text-split>Our branding strategies aim to forge emotional connections with audiences.</p>
+              </article>
+              <article class="recent-projects__item">
+                <div class="recent-projects__image-wrapper">
+                  <img src="./src/assets/images/recent-projects/image-3.png" alt="Recent projects image 3" class="recent-projects__image">
+                </div>
+                <p class="recent-projects__description" words-slide-up text-split>We prioritize timely delivery to ensure seamless project execution and client satisfaction.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+        <!-- /Recent Project Section -->
+
+        <!-- About me Section -->
+        <section id="aboutMe" class="section about-me">
+          <div class="container about-me__container">
+            <div class="row">
+              <!-- About me Left -->
+              <div class="col-md-4 about-me__left">
+                <div class="about-me__item">
+                  <h3 class="about-me__heading nowrap" letters-slide-up text-split>Hello, I'm Connie Lang!</h3>
+                  <p class="about-me__description">Welcome to my creative space. At 32, I'm a Creative Designer & Visual Artist based in vibrant San Francisco, CA. With over 8 years of experience in branding, web design, and digital marketing, I've honed my craft to transform visions into stunning visual realities.</p>
+                </div>
+                <div class="about-me__item">
+                  <h3 class="about-me__heading" letters-slide-up text-split>What Drives Me</h3>
+                  <p class="about-me__description">I'm a passionate and innovative designer, constantly seeking new ways to push creative boundaries. I thrive on staying ahead of the latest design trends, ensuring every project I touch is not only beautiful but also impactful and forward-thinking.</p>
+                </div>
+              </div>
+              <!-- About me middle -->
+              <div class="col-md-4 about-me__middle">
+                <img src="./src/assets/images/aboutme/aboutme.png" alt="About me Conie Lang" class="about-me__image">
+              </div>
+              <!-- About be right -->
+              <div class="col-md-4 about-me__right">
+                <div class="about-me__item">
+                  <h3 class="about-me__heading nowrap" letters-slide-up text-split>My Design Journey</h3>
+                  <p class="about-me__description">I believe great design isn't just about aesthetics—it's about purpose and connection. Every logo, every graphic, and every brand identity I create is built on a foundation of understanding your vision, your audience, and your unique story.</p>
+                </div>
+                <!-- CTA Get In Touch -->
+                <div class="cta-wrapper-3">
+                  <button id="connect" class="cta cta--get-in-touch">
+                    <p letters-slide-up text-split>Get in Touch</p>
+                    <div class="cta__icon-wrapper">
+                      <img src="./src/assets/svgs/cta/Icon.svg" alt="Right arrow" class="cta__icon">
+                    </div>
+                  </button>
+                </div>
+                <div class="about-me__item">
+                  <h3 class="about-me__heading" letters-slide-up text-split>More Than Just Pixels</h3>
+                  <p class="about-me__description">For me, design is a journey of collaboration and discovery. I'm committed to providing not just beautiful visuals, but also strategic solutions that help your business thrive and stand out in a crowded market.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- /About me Section -->
+
+        <!-- Project Vertical Gallery Section -->
+        <section id="projectGallery" class="section project-gallery">
+          <div class="container project-gallery__container">
+
+            <!-- Sticky heading wrapper -->
+            <div class="project-gallery__heading-wrapper">
+              <h2 class="project-gallery__heading">
+                <span class="project-gallery__word">Custom</span>
+                <span class="project-gallery__word">Branding</span>
+                <span class="project-gallery__word">Solutions</span>
+                <span class="project-gallery__word">for</span>
+                <span class="project-gallery__word">Your</span>
+                <span class="project-gallery__word">Business</span>
+              </h2>
+            </div>
+
+            <!-- Image Grid -->
+            <div class="project-gallery__images-grid">
+              <!-- Each image item -->
+              <div id="card-1" class="project-gallery__image-item project-gallery__image-item--left">
+                <img src="./src/assets/images/projects/image-1.png" alt="Project Image 1" class="project-gallery__image">
+              </div>
+              <div id="card-2" class="project-gallery__image-item project-gallery__image-item--right">
+                <img src="./src/assets/images/projects/image-2.png" alt="Project Image 2" class="project-gallery__image">
+              </div>
+              <div id="card-3" class="project-gallery__image-item project-gallery__image-item--middle">
+                <img src="./src/assets/images/projects/image-3.png" alt="Project Image 3" class="project-gallery__image">
+              </div>
+              <div id="card-4" class="project-gallery__image-item project-gallery__image-item--left">
+                <img src="./src/assets/images/projects/image-4.png" alt="Project Image 4" class="project-gallery__image">
+              </div>
+              <div id="card-5" class="project-gallery__image-item project-gallery__image-item--right">
+                <img src="./src/assets/images/projects/image-5.png" alt="Project Image 5" class="project-gallery__image">
+              </div>
+              <div id="card-6" class="project-gallery__image-item project-gallery__image-item--middle">
+                <img src="./src/assets/images/projects/image-6.png" alt="Project Image 6" class="project-gallery__image">
+              </div>
+            </div>
+    
+          </div>
+        </section>
+        <!-- /Project Vertical Gallery Section -->
+
+        <!-- Services & Processes Section -->
+        <section id="servicesAndProcesses" class="services-and-processes">
+          <div class="services-and-processes__container">
+            <div class="services-and-processes__grid">
+              <!-- Left sticky -->
+              <div class="services-and-processes__left">
+                <div class="services-and-processes__body">
+                  <h2 class="services-and-processes__title">Services & Processes</h2>
+                  <p class="services-and-processes__copy">
+                    At Connie Lang, we specialize in a range of creative services designed to elevate your projects. Our expertise spans from branding to digital design, ensuring a tailored approach for every client.
+                  </p>
+                </div>
+              </div>
+              <!-- Right smooth scroll -->
+              <div class="services-and-processes__right">
+                <div class="services-and-processes__list-container">
+                  <div class="services-and-processes__list">
+                    <!-- Design -->
+                    <div id="service1" class="services-and-processes__list-item">
+                      <div class="services-and-processes__icon-wrapper">
+                        <img src="./src/assets/svgs/services-processes/target.svg" alt="Target icon" class="services-and-processes__icon">
+                      </div>
+                      <div class="services-and-processes__content">
+                        <h3 class="services-and-processes__heading">Design Consultation</h3>
+                        <p class="services-and-processes__description">Understanding your vision and translating your ideas into impactful visual solutions. We'll discuss your brand, target audience, and project goals to ensure the final design perfectly aligns with your objectives.</p>
+                      </div>
+                    </div>
+                    <!-- Search -->
+                    <div id="service2" class="services-and-processes__list-item">
+                      <div class="services-and-processes__icon-wrapper">
+                        <img src="./src/assets/svgs/services-processes/search.svg" alt="Search Identity & Logo Design icon" class="services-and-processes__icon">
+                      </div>
+                      <div class="services-and-processes__content">
+                        <h3 class="services-and-processes__heading">Brand Identity & Logo Design</h3>
+                        <p class="services-and-processes__description">Ready for a logo that truly stands out? I'll craft unique and memorable logos that embody your brand's essence. This isn't just about a pretty picture; it's about developing a core identity that speaks volumes. My process includes creating initial concepts for you to explore, refining your chosen direction based on your feedback, and delivering comprehensive brand guidelines for consistent use. You'll also receive your final logo in all the file formats you'll ever need for both print and digital use.</p>
+                      </div>
+                    </div>
+                    <!-- Design -->
+                    <div id="service3" class="services-and-processes__list-item">
+                      <div class="services-and-processes__icon-wrapper">
+                        <img src="./src/assets/svgs/services-processes/design.svg" alt="Design icon" class="services-and-processes__icon">
+                      </div>
+                      <div class="services-and-processes__content">
+                        <h3 class="services-and-processes__heading">Graphic Design Services</h3>
+                        <p class="services-and-processes__description">Beyond the logo, I bring your brand to life through a full suite of graphic design solutions. Need to get noticed everywhere? From eye-catching marketing materials like brochures and flyers, to impactful digital assets for your social media and website, I've got you covered. I can also create beautifully presented packaging design that makes your products pop and design print collateral like business cards and letterheads that leave a lasting impression.</p>
+                      </div>
+                    </div>
+                    <!-- Steps -->
+                    <div id="service4" class="services-and-processes__list-item">
+                      <div class="services-and-processes__icon-wrapper">
+                        <img src="./src/assets/svgs/services-processes/steps.svg" alt="Steps icon" class="services-and-processes__icon">
+                      </div>
+                      <div class="services-and-processes__content">
+                        <h3 class="services-and-processes__heading">Design Process</h3>
+                        <p class="services-and-processes__description">My design process is collaborative and transparent, ensuring you're involved every step of the way. It all starts with a Discovery Call where we simply chat about your project. Then, you'll receive a clear Proposal & Agreement outlining the scope and timeline. I'll then dive deep into Research & Conceptualization to spark brilliant ideas, followed by Design & Presentation where you'll see your ideas come to life. Your feedback guides the Feedback & Revisions stage, and finally, it's all about Finalization & Delivery of your stunning new design.</p>
+                      </div>
+                    </div>
+                    <!-- Stack -->
+                    <div id="service5" class="services-and-processes__list-item">
+                      <div class="services-and-processes__icon-wrapper">
+                        <img src="./src/assets/svgs/services-processes/stack.svg" alt="Stack icon" class="services-and-processes__icon">
+                      </div>
+                      <div class="services-and-processes__content">
+                        <h3 class="services-and-processes__heading">Workshops & Resources</h3>
+                        <p class="services-and-processes__description">Looking to boost your own design knowledge? I offer workshops and resources designed to empower your creative journey. Learn the branding basics for small businesses to unlock your brand's full potential, or get practical DIY graphic design tips that make design easy for everyone. I can also help you understand different file types so you never have to wonder "what file do I need?" again.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- /Services & Processes Section -->
+
+        <!-- Contact CTA Section -->
+        <section id="getInTouch" class="get-in-touch">
+          <div class="get-in-touch__container">
+            <div class="get-in-touch__content">
+              <h2 letters-fade-in text-split class="get-in-touch__title">
+                <span>Connect</span>
+                <span>with</span>
+                <span>Connie Lang</span>   
+              </h2>
+              <p letters-fade-in text-split class="get-in-touch__copy">We'd love to hear from you anytime!</p>
+            </div>
+            <!-- CTA Start a Project -->
+            <div class="cta-wrapper-3">
+              <button id="connect" class="cta cta--get-in-touch cta--width-3">
+                <p>Get in Touch</p>
+                <div class="cta__icon-wrapper">
+                  <img src="./src/assets/svgs/cta/Icon.svg" alt="Right arrow" class="cta__icon">
+                </div>
+              </button>
+            </div>
+          </div>
+        </section>
+        <!-- /Contact CTA Section -->
+
+        <!-- Social Section -->
+        <section id="social" class="social">
+          <div class="social__container">
+            <header class="social__header">
+              <h2 class="social__title">Discover the Journey of Connie Lang</h2>
+              <p class="social__copy">Discover the creativity and passion behind Connie Lang's innovative projects and services.</p>
+            </header>
+            <div class="social__huge-text-link-container">
+              <ul class="social__huge-text-link-list">
+                <li class="social__huge-text-link-item">
+                  <a href="">Facebook</a>
+                </li>
+                <li class="social__huge-text-link-item">
+                  <a href="">Instagram</a>
+                </li>
+                <li class="social__huge-text-link-item">
+                  <a href="">Twitter</a>
+                </li>
+                <li class="social__huge-text-link-item">
+                  <a href="">LinkedIn</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Huge Text -->
+      <div class="huge-text-container">
+        <p class="huge-text">Connie</p>
+      </div>
+
+      
+    </div>
+  </div>
+  <!-- Footer Section -->
+  <footer id="footer" class="footer">
+    <div class="footer__container">
+      <div class="footer__top">
+        <div class="footer__content-wrapper">
+          <p words-slide-up text-split class="footer__copy">By subscribing, you consent to our Privacy Policy and receiving updates.</p>
+          <div class="footer__content">
+            <div class="footer__item">
+              <p words-slide-up text-split class="footer__text-top">Connie</p>
+              <p words-slide-up text-split class="footer__text-bottom">Lang</p>
+            </div>
+            <div class="footer__item">
+              <p words-slide-up text-split class="footer__text-top">Time</p>
+              <p words-slide-up text-split class="footer__text-bottom">1:24 PM CEST</p>
+            </div>
+            <div class="footer__item">
+              <p words-slide-up text-split class="footer__text-top">Location</p>
+              <p words-slide-up text-split class="footer__text-bottom">San Francisco, CA</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="divider"></div>
+      <div class="footer__bottom">
+        <p class="copyright">&copy; 2025 Connie Lang. All rights reserved.</p>
+        <div class="footer__social-wrapper">
+          <ul class="footer__social-list">
+            <li class="footer__social-item">
+              <div class="footer__social-icon-wrapper">
+                <img src="./src/assets/svgs/social/facebook.svg" alt="Facebook icon" class="footer__social-icon">
+              </div>
+              <p class="footer__social-text">Facebook</p>
+            </li>
+            <li class="footer__social-item">
+              <div class="footer__social-icon-wrapper">
+                <img src="./src/assets/svgs/social/instagram.svg" alt="Instagram icon" class="footer__social-icon">
+              </div>
+              <p class="footer__social-text">Instagram</p>
+            </li>
+            <li class="footer__social-item">
+              <div class="footer__social-icon-wrapper">
+                <img src="./src/assets/svgs/social/x.svg" alt="X icon" class="footer__social-icon">
+              </div>
+              <p class="footer__social-text">X</p>
+            </li>
+            <li class="footer__social-item">
+              <div class="footer__social-icon-wrapper">
+                <img src="./src/assets/svgs/social/linkedin.svg" alt="LinkedIn icon" class="footer__social-icon">
+              </div>
+              <p class="footer__social-text">LinkedIn</p>
+            </li>
+            <li class="footer__social-item">
+              <div class="footer__social-icon-wrapper">
+                <img src="./src/assets/svgs/social/youtube.svg" alt="YouTube icon" class="footer__social-icon">
+              </div>
+              <p class="footer__social-text">YouTube</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://unpkg.com/split-type"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13/dist/ScrollSmoother.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js"></script>
+  <script src="./src/js/animation.js"></script>
+  <script src="./src/js/parallax.js"></script>
+  <script src="./src/js/verticalScroll.js"></script>
+  <script src="./src/js/smoothLinks.js"></script>
+  <script src="./src/js/fullscreenMenu.js"></script>
+</body>
+</html>
